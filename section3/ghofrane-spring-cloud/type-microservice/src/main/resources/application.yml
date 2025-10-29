@@ -1,0 +1,25 @@
+server:
+  port: 8099
+spring:
+  application:
+    name: type-microservice
+  datasource:
+    url: 'jdbc:h2:mem:typedb'
+  h2:
+    console:
+      enabled: true
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+  cloud:
+    config:
+      enabled: false
+    discovery:
+      enabled: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'
